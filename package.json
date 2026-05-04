@@ -1,0 +1,22 @@
+{
+  "name": "bailey",
+  "version": "0.0.1",
+  "description": "Bailey AI Server",
+  "keywords": [
+    "bailey",
+    "ai",
+    "rueter"
+  ],
+  "license": "MIT",
+  "author": "aaron-meche",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "rueter-ai": "^0.3.2"
+  }
+}
